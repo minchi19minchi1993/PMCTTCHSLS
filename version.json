@@ -1,8 +1,8 @@
 {
-  "version": "2.7.7",
-  "min_version": "2.7.7",
+  "version": "2.7.8",
+  "min_version": "2.7.8",
   "force_update": true,
-  "download_url": "https://github.com/minchi19minchi1993/PMCTTCHSLS/releases/download/v2.7.7/ChamThiTHCSLS.exe",
-  "sha256": "1c746199840ed333cb60b9551908bab2fe691eeb0539a3c76628ca3c6be59b68",
-  "changelog": "Phiên bản v2.7.7\n- Sửa triệt để lỗi treo thanh tải khi tự động cập nhật & kích hoạt bản quyền trước khi vào màn hình chính (Tkinter thread-safe polling trên Python 3.14)\n- Lưu/Mở dự án kỳ thi (.json) trọn gói: tự nhúng mẫu phiếu đang dùng cùng thang điểm, thông số OMR, DS học sinh & đáp án\n- Tăng tốc kiểm tra & tải cập nhật GitHub < 1 giây (ưu tiên IPv4 + tự dự phòng link Release) và chống lệch lưới từng khối"
+  "download_url": "https://github.com/minchi19minchi1993/PMCTTCHSLS/releases/download/v2.7.8/ChamThiTHCSLS.exe",
+  "sha256": "2e8b492659bc7bc858029a7037a3cd326322f6faaa3bcf815f9af048b171af15",
+  "changelog": "Phiên bản v2.7.8\n- Nâng cấp bộ căn lưới 3 tầng toàn diện cho CẢ phiếu cũ và phiếu mới:\n  + Tự động khử cong/trượt dọc tới ±65px và độ nghiêng trái-phải bằng Affine dãy mốc lề (kể cả mẫu cũ lưu corners_4, hết hẳn lỗi nhảy dòng trên bài gập góc/co giấy)\n  + Auto-Snap từng khối + tinh chỉnh nghiêng & co giãn 2 nửa nội khối + cứu hộ theo khối lân cận\n  + Phiếu mới Tab 7 (3 mốc đen/khối): Affine 3 mốc + vi tinh chỉnh vành tròn ±3px\n- Đầy đủ Lưu/Mở dự án kỳ thi trọn gói (Mức A) và tự cập nhật mượt < 1 giây"
 }
