@@ -1,8 +1,8 @@
 {
-  "version": "2.7.3",
-  "min_version": "2.7.3",
+  "version": "2.7.4",
+  "min_version": "2.7.4",
   "force_update": true,
-  "download_url": "https://github.com/minchi19minchi1993/PMCTTCHSLS/releases/download/v2.7.3/ChamThiTHCSLS.exe",
-  "sha256": "accd953183ecb07038076f43e3ca251dfb2874de23cbd9d81889d7dde811862a",
-  "changelog": "Phiên bản v2.7.3\n- Chấm phiếu cũ chống lệch lưới hàng loạt: tự khử cong giấy ADF + Auto-Snap từng khối (SBD, Mã đề, Phần I/II/III)\n- Nâng cấp Tab 7 thiết kế phiếu mới: 3 mốc vuông đen định vị riêng từng khối (SBD, Mã đề, Phần I mỗi 10 câu, Phần II từng câu 4 ý Đ/S, Phần III từng câu) + tự sinh lưới chấm chuẩn\n- Bảo mật kích hoạt theo Mã máy (Google Sheet, Offline 1 ngày), dùng thử 30 bài/lần và tự cập nhật bắt buộc từ GitHub"
+  "download_url": "https://github.com/minchi19minchi1993/PMCTTCHSLS/releases/download/v2.7.4/ChamThiTHCSLS.exe",
+  "sha256": "d82e6af120ab0d4570ed148c31ba67d976b238e7159ac5f5c933db179521bd1c",
+  "changelog": "Phiên bản v2.7.4\n- Tăng tốc kiểm tra & tải cập nhật GitHub lên < 0.5 giây (ưu tiên IPv4 + tự dự phòng link Release)\n- Tab 7 thiết kế phiếu mới: mặc định để trống tên mẫu & nhắc nhập tên trước khi lưu lưới chấm OMR; hỗ trợ 3 mốc đen định vị riêng từng khối\n- Chấm phiếu cũ chống lệch lưới hàng loạt: tự khử cong giấy ADF + Auto-Snap từng khối (SBD, Mã đề, Phần I/II/III)"
 }
