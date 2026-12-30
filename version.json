@@ -2,7 +2,7 @@
   "version": "2.7.5",
   "min_version": "2.7.5",
   "force_update": true,
-  "download_url": "https://github.com/minchi19minchi1993/PMCTTCHSLS/releases/download/v2.7.5/ChamThiTHCSLS.exe",
+  "download_url": "https://github.com/minchi19minchi1993/PMCTTCHSLS/releases/download/v.2.7.5/ChamThiTHCSLS.exe",
   "sha256": "8dfcd870c09f68ac7badba8dafa54429550d705f1c1230f30e1aee4c117831eb",
   "changelog": "Phiên bản v2.7.5\n- Nâng cấp Lưu/Mở dự án kỳ thi (.json) trọn gói: tự nhúng mẫu phiếu đang dùng (lưới, 3 mốc/khối, thiết kế Tab 7) cùng thang điểm, thông số OMR, DS học sinh và đáp án; tự khôi phục mẫu khi mở sang máy khác\n- Tăng tốc kiểm tra & tải cập nhật GitHub < 1 giây (ưu tiên IPv4 + tự dự phòng link Release)\n- Tab 7 mặc định để trống tên mẫu & nhắc nhập tên trước khi lưu; chống lệch lưới hàng loạt bằng Auto-Snap từng khối & 3 mốc riêng từng khối"
 }
